@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**240** solved · 204 problems · 9 labs · 26 math · 1 intuition
+**241** solved · 205 problems · 9 labs · 26 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -182,6 +182,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Instance Normalization (IN) Implementation](https://www.deep-ml.com/problems/143) | medium | 2026-09-30 | [solution](problems/0143-instance-normalization-in-implementation) |
 | [K-Means Clustering](https://www.deep-ml.com/problems/17) | medium | 2024-07-31 | [solution](problems/0017-k-means-clustering) |
 | [KV Cache for Efficient Autoregressive Attention](https://www.deep-ml.com/problems/376) | medium | 2026-10-16 | [solution](problems/0376-kv-cache-for-efficient-autoregressive-attention) |
+| [Latent Diffusion's First Stage: Latent Shapes, the KL-Regularized Sample and the VQ Layer in the Decoder](https://www.deep-ml.com/problems/2659) | medium | 2026-12-31 | [solution](problems/2659-latent-diffusion-s-first-stage-latent-shapes-the-kl-regularized-sample-and-the-vq-layer-in-the-decoder) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2024-07-26 | [solution](problems/0009-matrix-times-matrix) |
 | [Matrix Transformation ](https://www.deep-ml.com/problems/7) | medium | 2024-07-26 | [solution](problems/0007-matrix-transformation) |
 | [MLP Character-Level Language Model Forward Pass](https://www.deep-ml.com/problems/989) | medium | 2026-10-15 | [solution](problems/0989-mlp-character-level-language-model-forward-pass) |

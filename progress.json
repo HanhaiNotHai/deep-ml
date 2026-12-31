@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:26:22.547Z",
+  "generated_at": "2026-12-31T08:54:29.597Z",
   "items": {
     "problem:169": {
       "kind": "problem",
@@ -3068,6 +3068,19 @@
       "path": "math/0827-classifier-free-guidance-in-latent-diffusion-the-scale-s-two-passes-per-step-and-what-it-trades",
       "first_solved_at": "2026-12-31T08:26:18.214Z",
       "last_pushed_at": "2026-12-31T08:26:18.214Z"
+    },
+    "problem:2659": {
+      "kind": "problem",
+      "id": "2659",
+      "title": "Latent Diffusion's First Stage: Latent Shapes, the KL-Regularized Sample and the VQ Layer in the Decoder",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2659",
+      "path": "problems/2659-latent-diffusion-s-first-stage-latent-shapes-the-kl-regularized-sample-and-the-vq-layer-in-the-decoder",
+      "first_solved_at": "2026-12-31T08:54:27.894Z",
+      "last_pushed_at": "2026-12-31T08:54:27.894Z",
+      "language": "python",
+      "lines": 43
     }
   }
 }
