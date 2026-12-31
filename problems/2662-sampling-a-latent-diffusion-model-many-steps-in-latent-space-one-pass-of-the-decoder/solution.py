@@ -2,14 +2,15 @@ from typing import Callable
 
 import numpy as np
 from numpy.random import Generator
+from numpy.typing import NDArray
 
 
 def ldm_sample(
     latent_shape: tuple[int],
     timesteps: list[int],
-    eps_model: Callable,
-    update,
-    decode,
+    eps_model: Callable[[NDArray, int, str | None], NDArray],
+    update: Callable[[NDArray, NDArray, int], NDArray],
+    decode: Callable[[NDArray], NDArray],
     sigma_hat: float,
     rng: Generator,
     cond: str | None = None,
