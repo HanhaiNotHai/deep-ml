@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:53:47.244Z",
+  "generated_at": "2026-12-31T07:54:39.694Z",
   "items": {
     "problem:169": {
       "kind": "problem",
@@ -3024,6 +3024,17 @@
       "last_pushed_at": "2026-12-31T06:53:45.739Z",
       "language": "python",
       "lines": 6
+    },
+    "math:137": {
+      "kind": "math",
+      "id": "137",
+      "title": "DDPM Forward-Process Variance Schedule",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/137",
+      "path": "math/0137-ddpm-forward-process-variance-schedule",
+      "first_solved_at": "2026-12-31T07:54:38.895Z",
+      "last_pushed_at": "2026-12-31T07:54:38.895Z"
     }
   }
 }
