@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:10:59.495Z",
+  "generated_at": "2026-12-31T06:53:47.244Z",
   "items": {
     "problem:169": {
       "kind": "problem",
@@ -3011,6 +3011,19 @@
       "last_pushed_at": "2026-12-31T04:10:57.117Z",
       "language": "python",
       "lines": 33
+    },
+    "intuition:fade-to-static": {
+      "kind": "intuition",
+      "id": "fade-to-static",
+      "title": "Fade to static",
+      "difficulty": "easy",
+      "category": "Graphs, noise and speed",
+      "url": "https://www.deep-ml.com/intuition/fade-to-static",
+      "path": "intuition/fade-to-static-fade-to-static",
+      "first_solved_at": "2026-12-31T06:53:45.739Z",
+      "last_pushed_at": "2026-12-31T06:53:45.739Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }

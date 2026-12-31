@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**235** solved · 204 problems · 9 labs · 22 math · 0 intuition
+**236** solved · 204 problems · 9 labs · 22 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -257,6 +257,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Variance Preservation and He/Glorot Scaling](https://www.deep-ml.com/math-problems/131) | medium | 2026-11-04 | [solution](math/0131-variance-preservation-and-he-glorot-scaling) |
 | [Why Scale by sqrt(d_k)](https://www.deep-ml.com/math-problems/230) | medium | 2026-11-11 | [solution](math/0230-why-scale-by-sqrt-d-k) |
 | [KL Divergence](https://www.deep-ml.com/math-problems/25) | hard | 2026-10-16 | [solution](math/0025-kl-divergence) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Fade to static](https://www.deep-ml.com/intuition/fade-to-static) | easy | 2026-12-31 | [solution](intuition/fade-to-static-fade-to-static) |
 
 ---
 
