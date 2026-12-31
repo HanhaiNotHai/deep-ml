@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**232** solved · 202 problems · 9 labs · 21 math
+**233** solved · 203 problems · 9 labs · 21 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -193,6 +193,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [One Training Step](https://www.deep-ml.com/problems/1219) | medium | 2026-09-28 | [solution](problems/1219-one-training-step) |
 | [Overlapping Max Pooling](https://www.deep-ml.com/problems/190) | medium | 2026-10-09 | [solution](problems/0190-overlapping-max-pooling) |
 | [Principal Component Analysis (PCA) Implementation](https://www.deep-ml.com/problems/19) | medium | 2024-07-31 | [solution](problems/0019-principal-component-analysis-pca-implementation) |
+| [Rectifier Networks: A Denoising Auto-Encoder with a Softplus Reconstruction Layer](https://www.deep-ml.com/problems/2560) | medium | 2026-12-31 | [solution](problems/2560-rectifier-networks-a-denoising-auto-encoder-with-a-softplus-reconstruction-layer) |
 | [Sample from MLP Character Language Model](https://www.deep-ml.com/problems/991) | medium | 2026-10-15 | [solution](problems/0991-sample-from-mlp-character-language-model) |
 | [SGD with Momentum Step](https://www.deep-ml.com/problems/1235) | medium | 2026-09-28 | [solution](problems/1235-sgd-with-momentum-step) |
 | [Shortcut Connection Gradient Effect in Deep Networks](https://www.deep-ml.com/problems/1008) | medium | 2026-11-09 | [solution](problems/1008-shortcut-connection-gradient-effect-in-deep-networks) |

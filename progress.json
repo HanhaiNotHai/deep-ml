@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-11T09:43:50.198Z",
+  "generated_at": "2026-12-31T02:42:55.967Z",
   "items": {
     "problem:169": {
       "kind": "problem",
@@ -2974,6 +2974,19 @@
       "path": "math/0230-why-scale-by-sqrt-d-k",
       "first_solved_at": "2026-11-11T09:43:48.809Z",
       "last_pushed_at": "2026-11-11T09:43:48.809Z"
+    },
+    "problem:2560": {
+      "kind": "problem",
+      "id": "2560",
+      "title": "Rectifier Networks: A Denoising Auto-Encoder with a Softplus Reconstruction Layer",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2560",
+      "path": "problems/2560-rectifier-networks-a-denoising-auto-encoder-with-a-softplus-reconstruction-layer",
+      "first_solved_at": "2026-12-31T02:42:54.944Z",
+      "last_pushed_at": "2026-12-31T02:42:54.944Z",
+      "language": "python",
+      "lines": 50
     }
   }
 }
