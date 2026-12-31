@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:14:07.908Z",
+  "generated_at": "2026-12-31T08:17:58.715Z",
   "items": {
     "problem:169": {
       "kind": "problem",
@@ -3046,6 +3046,17 @@
       "path": "math/0825-why-latent-diffusion-leaves-pixel-space-perceptual-compression-then-diffusion",
       "first_solved_at": "2026-12-31T08:14:07.039Z",
       "last_pushed_at": "2026-12-31T08:14:07.039Z"
+    },
+    "math:826": {
+      "kind": "math",
+      "id": "826",
+      "title": "Choosing the Downsampling Factor f: Latent Size, Reconstruction Quality and Training Speed",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/826",
+      "path": "math/0826-choosing-the-downsampling-factor-f-latent-size-reconstruction-quality-and-training-speed",
+      "first_solved_at": "2026-12-31T08:17:56.832Z",
+      "last_pushed_at": "2026-12-31T08:17:56.832Z"
     }
   }
 }
