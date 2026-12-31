@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:23:46.171Z",
+  "generated_at": "2026-12-31T09:45:36.851Z",
   "items": {
     "problem:169": {
       "kind": "problem",
@@ -3094,6 +3094,19 @@
       "last_pushed_at": "2026-12-31T09:23:44.211Z",
       "language": "python",
       "lines": 34
+    },
+    "problem:2661": {
+      "kind": "problem",
+      "id": "2661",
+      "title": "Cross-Attention Conditioning Inside the Latent Diffusion UNet",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2661",
+      "path": "problems/2661-cross-attention-conditioning-inside-the-latent-diffusion-unet",
+      "first_solved_at": "2026-12-31T09:45:35.308Z",
+      "last_pushed_at": "2026-12-31T09:45:35.308Z",
+      "language": "python",
+      "lines": 39
     }
   }
 }
