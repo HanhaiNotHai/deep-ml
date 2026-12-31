@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**241** solved · 205 problems · 9 labs · 26 math · 1 intuition
+**242** solved · 206 problems · 9 labs · 26 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -203,6 +203,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Solve Linear Equations using Jacobi Method](https://www.deep-ml.com/problems/11) | medium | 2024-07-29 | [solution](problems/0011-solve-linear-equations-using-jacobi-method) |
 | [Temperature Sampling](https://www.deep-ml.com/problems/378) | medium | 2026-10-16 | [solution](problems/0378-temperature-sampling) |
 | [Tensor Puzzle: Cumulative Sum via Triangular Matmul](https://www.deep-ml.com/problems/1274) | medium | 2026-11-03 | [solution](problems/1274-tensor-puzzle-cumulative-sum-via-triangular-matmul) |
+| [The Latent Diffusion Training Loss: Rescaled Latents and Concatenated Conditioning](https://www.deep-ml.com/problems/2660) | medium | 2026-12-31 | [solution](problems/2660-the-latent-diffusion-training-loss-rescaled-latents-and-concatenated-conditioning) |
 | [Top-p (Nucleus) Sampling](https://www.deep-ml.com/problems/383) | medium | 2026-10-16 | [solution](problems/0383-top-p-nucleus-sampling) |
 | [Train Bigram Language Model as a Neural Network](https://www.deep-ml.com/problems/988) | medium | 2026-10-15 | [solution](problems/0988-train-bigram-language-model-as-a-neural-network) |
 | [Build a VQ-VAE from Scratch](https://www.deep-ml.com/problems/699) | hard | 2026-12-31 | [solution](problems/0699-build-a-vq-vae-from-scratch) |

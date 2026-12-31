@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:54:29.597Z",
+  "generated_at": "2026-12-31T09:23:46.171Z",
   "items": {
     "problem:169": {
       "kind": "problem",
@@ -3081,6 +3081,19 @@
       "last_pushed_at": "2026-12-31T08:54:27.894Z",
       "language": "python",
       "lines": 43
+    },
+    "problem:2660": {
+      "kind": "problem",
+      "id": "2660",
+      "title": "The Latent Diffusion Training Loss: Rescaled Latents and Concatenated Conditioning",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2660",
+      "path": "problems/2660-the-latent-diffusion-training-loss-rescaled-latents-and-concatenated-conditioning",
+      "first_solved_at": "2026-12-31T09:23:44.211Z",
+      "last_pushed_at": "2026-12-31T09:23:44.211Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }
