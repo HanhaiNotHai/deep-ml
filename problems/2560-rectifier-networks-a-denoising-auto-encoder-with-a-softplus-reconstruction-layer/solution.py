@@ -26,7 +26,7 @@ def dae_loss_and_grads(
     l = (x - sp_f) ** 2
     loss = np.mean(np.sum(l, axis=1))
 
-    df = 2 * (sp_f - x) / (1 + np.exp(-f)) / B
+    df = 2 * (sp_f - x) * np.exp(-np.logaddexp(0, -f)) / B
 
     dW_dec = (h.T @ df).T
     db_dec = np.sum(df, axis=0)
