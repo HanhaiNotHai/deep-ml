@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**239** solved · 204 problems · 9 labs · 25 math · 1 intuition
+**240** solved · 204 problems · 9 labs · 26 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -244,6 +244,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Arithmetic Intensity of Matmul vs Decode Attention](https://www.deep-ml.com/math-problems/63) | medium | 2026-10-19 | [solution](math/0063-arithmetic-intensity-of-matmul-vs-decode-attention) |
 | [Bayes' Theorem](https://www.deep-ml.com/math-problems/20) | medium | 2026-11-02 | [solution](math/0020-bayes-theorem) |
 | [Choosing the Downsampling Factor f: Latent Size, Reconstruction Quality and Training Speed](https://www.deep-ml.com/math-problems/826) | medium | 2026-12-31 | [solution](math/0826-choosing-the-downsampling-factor-f-latent-size-reconstruction-quality-and-training-speed) |
+| [Classifier-Free Guidance in Latent Diffusion: The Scale s, Two Passes per Step and What It Trades](https://www.deep-ml.com/math-problems/827) | medium | 2026-12-31 | [solution](math/0827-classifier-free-guidance-in-latent-diffusion-the-scale-s-two-passes-per-step-and-what-it-trades) |
 | [DDPM Forward-Process Variance Schedule](https://www.deep-ml.com/math-problems/137) | medium | 2026-12-31 | [solution](math/0137-ddpm-forward-process-variance-schedule) |
 | [ELBO Decomposition with Gaussian KL](https://www.deep-ml.com/math-problems/136) | medium | 2026-12-31 | [solution](math/0136-elbo-decomposition-with-gaussian-kl) |
 | [Information Theory: Entropy](https://www.deep-ml.com/math-problems/24) | medium | 2026-10-12 | [solution](math/0024-information-theory-entropy) |

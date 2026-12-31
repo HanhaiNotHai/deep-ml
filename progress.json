@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:17:58.715Z",
+  "generated_at": "2026-12-31T08:26:22.547Z",
   "items": {
     "problem:169": {
       "kind": "problem",
@@ -3057,6 +3057,17 @@
       "path": "math/0826-choosing-the-downsampling-factor-f-latent-size-reconstruction-quality-and-training-speed",
       "first_solved_at": "2026-12-31T08:17:56.832Z",
       "last_pushed_at": "2026-12-31T08:17:56.832Z"
+    },
+    "math:827": {
+      "kind": "math",
+      "id": "827",
+      "title": "Classifier-Free Guidance in Latent Diffusion: The Scale s, Two Passes per Step and What It Trades",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/827",
+      "path": "math/0827-classifier-free-guidance-in-latent-diffusion-the-scale-s-two-passes-per-step-and-what-it-trades",
+      "first_solved_at": "2026-12-31T08:26:18.214Z",
+      "last_pushed_at": "2026-12-31T08:26:18.214Z"
     }
   }
 }
