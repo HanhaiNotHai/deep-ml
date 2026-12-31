@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**237** solved · 204 problems · 9 labs · 23 math · 1 intuition
+**238** solved · 204 problems · 9 labs · 24 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -240,6 +240,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [PagedAttention Internal Fragmentation](https://www.deep-ml.com/math-problems/67) | easy | 2026-10-19 | [solution](math/0067-pagedattention-internal-fragmentation) |
 | [Prefix-Cache Hit Rate and TTFT](https://www.deep-ml.com/math-problems/68) | easy | 2026-10-19 | [solution](math/0068-prefix-cache-hit-rate-and-ttft) |
 | [What the Bias Term Buys: Affine Maps, the Bias Gradient and When It Is Redundant](https://www.deep-ml.com/math-problems/277) | easy | 2026-11-03 | [solution](math/0277-what-the-bias-term-buys-affine-maps-the-bias-gradient-and-when-it-is-redundant) |
+| [Why Latent Diffusion Leaves Pixel Space: Perceptual Compression, Then Diffusion](https://www.deep-ml.com/math-problems/825) | easy | 2026-12-31 | [solution](math/0825-why-latent-diffusion-leaves-pixel-space-perceptual-compression-then-diffusion) |
 | [Arithmetic Intensity of Matmul vs Decode Attention](https://www.deep-ml.com/math-problems/63) | medium | 2026-10-19 | [solution](math/0063-arithmetic-intensity-of-matmul-vs-decode-attention) |
 | [Bayes' Theorem](https://www.deep-ml.com/math-problems/20) | medium | 2026-11-02 | [solution](math/0020-bayes-theorem) |
 | [DDPM Forward-Process Variance Schedule](https://www.deep-ml.com/math-problems/137) | medium | 2026-12-31 | [solution](math/0137-ddpm-forward-process-variance-schedule) |
